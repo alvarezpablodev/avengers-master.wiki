@@ -13,6 +13,7 @@
     Ir a www.google.com
     Descargar el codigo
     ```
+Proximamente las [Extensiones Visual Studio Code](Extensiones)
 
 
 
